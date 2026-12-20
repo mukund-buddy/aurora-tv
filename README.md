@@ -121,6 +121,14 @@ app/src/main/java/com/auroratv/launcher/
 
 ---
 
+## Download (Free — No Store Required)
+
+Grab the ready-to-install **2.2 MB R8-optimized APK** from **[GitHub Releases](https://github.com/mukund-buddy/aurora-tv/releases/latest)** — signed with a free self-signed Android SDK key (no Google Play fee required) for direct sideloading via ADB or a TV file manager.
+
+*(Prefer building yourself? Follow **Build From Source** below.)*
+
+---
+
 ## Build From Source
 
 ### Requirements
