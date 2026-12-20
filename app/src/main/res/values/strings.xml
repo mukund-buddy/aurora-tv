@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aurora TV</string>
+    <string name="app_subtitle">Kodak Edition</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_media">Media</string>
+    <string name="nav_live_tv">Live TV</string>
+    <string name="nav_settings">Settings</string>
+</resources>

@@ -1,0 +1,67 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Deep midnight canvas -->
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="320"
+                android:endY="180"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#050816" android:offset="0" />
+                <item android:color="#0B1220" android:offset="0.55" />
+                <item android:color="#191338" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Aurora ribbon glow -->
+    <path
+        android:pathData="M0,126 C64,82 122,42 188,68 C236,86 278,38 320,24 L320,104 C268,120 226,118 176,102 C118,84 64,132 0,152 Z"
+        android:fillAlpha="0.55">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="300"
+                android:endY="40"
+                android:startX="20"
+                android:startY="130"
+                android:type="linear">
+                <item android:color="#6D5DFC" android:offset="0" />
+                <item android:color="#8B5CF6" android:offset="0.5" />
+                <item android:color="#38BDF8" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Mountain silhouette -->
+    <path
+        android:fillColor="#070B18"
+        android:pathData="M0,180 L0,148 L52,124 L98,142 L152,110 L214,136 L268,118 L320,138 L320,180 Z" />
+    <!-- Minimal Aurora A emblem -->
+    <path
+        android:pathData="M138,116 L160,56 L182,116"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="182"
+                android:endY="116"
+                android:startX="138"
+                android:startY="56"
+                android:type="linear">
+                <item android:color="#38BDF8" android:offset="0" />
+                <item android:color="#F8FAFC" android:offset="0.55" />
+                <item android:color="#A855F7" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M148,96 C156,91 164,91 172,96"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round" />
+</vector>
